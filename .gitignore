@@ -1,0 +1,10 @@
+# Obsidian settings (may contain API keys and personal data)
+.obsidian/
+
+# OS files
+.DS_Store
+*.swp
+*.swo
+
+# Backup files
+*.bak
