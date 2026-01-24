@@ -1,8 +1,18 @@
-# Obsidian 敏感配置
+# ===========================================
+# Obsidian 敏感配置保护
+# ===========================================
+
+# 插件配置文件（可能包含 API Key）
 .obsidian/plugins/*/data.json
+
+# 但保留模板文件
 !.obsidian/plugins/*/data.json.example
+
+# Obsidian 工作区（个人配置，多设备不同）
 .obsidian/workspace.json
 .obsidian/workspace-mobile.json
+
+# 缓存和临时文件
 .obsidian/cache/
 .trash/
 
@@ -10,6 +20,18 @@
 .env
 .env.local
 
-# 系统文件
+# 其他敏感文件
+**/*secret*
+**/*credential*
+
+# macOS 系统文件
 .DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows 系统文件
 Thumbs.db
+desktop.ini
+
+# Obsidian 其他
+.obsidian/workspace
