@@ -1,0 +1,8 @@
+﻿.obsidian/plugins/*/data.json
+!.obsidian/plugins/*/data.json.example
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache/
+.trash/
+.env
+.env.local
