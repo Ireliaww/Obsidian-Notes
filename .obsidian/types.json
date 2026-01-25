@@ -8,11 +8,7 @@
     "TQ_short_mode": "checkbox",
     "TQ_show_backlink": "checkbox",
     "TQ_show_cancelled_date": "checkbox",
-<<<<<<< HEAD
-    "TQ_show_created_date": "date",
-=======
     "TQ_show_created_date": "checkbox",
->>>>>>> a39c5f6a53d9ae5bd4be306225aa6dab5823e835
     "TQ_show_depends_on": "checkbox",
     "TQ_show_done_date": "checkbox",
     "TQ_show_due_date": "checkbox",
@@ -27,7 +23,6 @@
     "TQ_show_tags": "checkbox",
     "TQ_show_task_count": "checkbox",
     "TQ_show_tree": "checkbox",
-    "TQ_show_urgency": "checkbox",
-    "date": "date"
+    "TQ_show_urgency": "checkbox"
   }
 }
